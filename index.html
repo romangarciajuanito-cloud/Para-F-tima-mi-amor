@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Crucial para móviles -->
+    <title>Para Fátima ❤️</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent; /* Quitar resaltado al tocar botones */
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #fad0c4 100%);
+            min-height: 100vh;
+            color: #5a2e31;
+            text-align: center;
+            padding: 15px;
+            position: relative;
+            overflow-x: hidden;
+        }
+        /* Fondo con corazones flotantes (optimizado para móviles) */
+        .fondo-corazones {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+        .corazon-flotante {
+            position: absolute;
+            color: #ff4d6d;
+            opacity: 0.5;
+            animation: flotar 6s linear infinite;
+        }
+        @keyframes flotar {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% { opacity: 0.5; }
+            90% { opacity: 0.5; }
+            100% {
+                transform: translateY(-15vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+        /* Contenedor ajustado a pantallas pequeñas */
+        .contenedor {
+            width: 100%;
+            max-width: 500px;
+            margin: 20px auto;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 20px 15px;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(255, 100, 130, 0.2);
+            position: relative;
+            z-index: 1;
+        }
+        h1 {
+            font-size: 2.2em;
+            margin-bottom: 15px;
+            color: #d63384;
+            line-height: 1.2;
+        }
+        /* Corazón que late (adaptado a móviles) */
+        .corazon-principal {
+            display: inline-block;
+            color: #ff4d6d;
+            animation: latir 1.5s ease-in-out infinite;
+            margin-left: 5px;
+        }
+        @keyframes latir {
+            0% { transform: scale(1); }
+            15% { transform: scale(1.2); }
+            30% { transform: scale(1); }
+            45% { transform: scale(1.2); }
+            60% { transform: scale(1); }
+            100% { transform: scale(1); }
+        }
+        p {
+            font-size: 1em;
+            line-height: 1.5;
+            margin-bottom: 12px;
+            text-align: justify;
+            padding: 0 8px;
+        }
+        /* Botones GRANDES y fáciles de tocar */
+        .botones-contenedor {
+            margin: 25px 0;
+            display: flex;
+            flex-direction: column; /* Uno debajo del otro en móviles */
+            gap: 18px;
+            padding: 0 10px;
+        }
+        .boton {
+            padding: 18px 20px;
+            border: none;
+            border-radius: 30px;
+            font-size: 1.1em;
+            font-weight: bold;
+            color: white;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.2s ease;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+            width: 100%; /* Ocupa todo el ancho */
+        }
+        .boton::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            background: rgba(255,255,255,0.3);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            transition: width 0.4s ease, height 0.4s ease;
+        }
+        .boton:active::after { /* Efecto al tocar (no solo pasar mouse) */
+            width: 250px;
+            height: 250px;
+        }
+        .boton:active {
+            transform: translateY(-2px);
+        }
+        #btn1 { background: linear-gradient(90deg, #ff5e7d, #ff9a9e); }
+        #btn2 { background: linear-gradient(90deg, #d63384, #f06595); }
+        #btn3 { background: linear-gradient(90deg, #a64ac9, #c44569); }
+        /* Animaciones ligeras para móviles */
+        .corazon-animacion, .flor-animacion {
+            position: fixed;
+            font-size: 1.8em;
+            animation: aparecer 0.8s ease-out forwards;
+            z-index: 2;
+            pointer-events: none;
+        }
+        .corazon-animacion { color: #ff4d6d; }
+        .flor-animacion { color: #ffb6c1; }
+        @keyframes aparecer {
+            0% { transform: scale(0); opacity: 1; }
+            50% { transform: scale(1.3); opacity: 0.8; }
+            100% { transform: scale(0); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="fondo-corazones" id="fondoCorazones"></div>
+
+    <div class="contenedor">
+        <h1>Para Fátima <span class="corazon-principal">❤️</span></h1>
+        
+        <p>Aunque el tiempo pase y no pueda verte todos los días, quiero que sepas que lo que siento por ti no cambia. No importa la distancia ni los momentos en los que no estamos juntos, porque en mi mente y en mi corazón sigues estando presente siempre.</p>
+        
+        <p>A veces la vida nos separa físicamente, pero nunca va a poder separar lo que siento por ti. Porque incluso en los días más normales, en los momentos más simples, hay algo que me recuerda a ti. Y es ahí cuando entiendo que lo que siento es real, fuerte y sincero.</p>
+        
+        <p>No necesito verte todos los días para quererte, porque mi cariño por ti no depende del tiempo ni del espacio, depende de lo que eres tú para mí. Y tú eres alguien muy importante, alguien que llegó a mi vida y la cambió.</p>
+        
+        <div class="botones-contenedor">
+            <button class="boton" id="btn1">Toca aquí ❤️</button>
+            <button class="boton" id="btn2">Otra sorpresa ✨</button>
+            <button class="boton" id="btn3">Haz llover flores 🌸</button>
+        </div>
+        
+        <p>Solo quería recordarte que te extraño... pero no es un simple "te extraño", es ese sentimiento que aparece cuando todo me recuerda a ti ❤️</p>
+        
+        <p>Y aunque no estemos cerca, sigo aquí... queriéndote, pensándote y esperando el momento en el que pueda volver a verte ❤️</p>
+        
+        <p>Porque amar también es saber esperar... y yo te esperaría el tiempo que sea necesario 🤗</p>
+    </div>
+
+    <script>
+        // Crear corazones flotantes (menos cantidad para no ralentizar)
+        function crearCorazonesFlotantes() {
+            const fondo = document.getElementById('fondoCorazones');
+            const cantidad = 12;
+            
+            for(let i=0; i<cantidad; i++) {
+                const corazon = document.createElement('div');
+                corazon.classList.add('corazon-flotante');
+                corazon.textContent = '❤️';
+                corazon.style.left = `${Math.random() * 100}vw`;
+                corazon.style.animationDelay = `${Math.random() * 8}s`;
+                corazon.style.fontSize = `${8 + Math.random() * 15}px`;
+                fondo.appendChild(corazon);
+            }
+        }
+
+        // Animación al tocar botones (adaptada a táctil)
+        function animacionPunto(x, y, tipo) {
+            const elemento = document.createElement('div');
+            elemento.classList.add(tipo === 'corazon' ? 'corazon-animacion' : 'flor-animacion');
+            elemento.textContent = tipo === 'corazon' ? '❤️' : '🌸';
+            elemento.style.left = `${x}px`;
+            elemento.style.top = `${y}px`;
+            document.body.appendChild(elemento);
+            setTimeout(() => elemento.remove(), 800);
+        }
+
+        // Acciones de botones (alertas adaptadas a móviles)
+        document.getElementById('btn1').addEventListener('click', (e) => {
+            animacionPunto(e.clientX, e.clientY, 'corazon');
+            alert('Te quiero más de lo que las palabras pueden decir, Fátima! ❤️');
+        });
+
+        document.getElementById('btn2').addEventListener('click', (e) => {
+            animacionPunto(e.clientX, e.clientY, 'corazon');
+            alert('Eres mi persona favorita en todo el mundo ✨');
+        });
+
+        document.getElementById('btn3').addEventListener('click', (e) => {
+            animacionPunto(e.clientX, e.clientY, 'flor');
+            // Flores por toda la pantalla
+            for(let i=0; i<10; i++) {
+                const flor = document.createElement('div');
+                flor.classList.add('flor-animacion');
+                flor.textContent = '🌸';
+                flor.style.left = `${Math.random() * 100}vw`;
+                flor.style.top = `${Math.random() * 100}vh`;
+                document.body.appendChild(flor);
+                setTimeout(() => flor.remove(), 1000);
+            }
+        });
+
+        // Iniciar efectos
+        crearCorazonesFlotantes();
+    </script>
+</body>
+</html>
